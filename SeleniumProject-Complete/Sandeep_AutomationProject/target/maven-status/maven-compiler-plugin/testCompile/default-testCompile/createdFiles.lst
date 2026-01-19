@@ -1,0 +1,5 @@
+com\cucumber\PageObjects\AmazonLocators.class
+AmazonStepDefinitions.class
+com\cucumber\PageObjects\CommonMethods.class
+TestRunner\MyRunner.class
+com\cucumber\base\BaseTest.class

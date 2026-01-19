@@ -1,0 +1,24 @@
+# ===== Maven =====
+target/
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Environment / secrets =====
+.env
+config.properties
+
+# ===== Selenium =====
+screenshots/
+reports/
